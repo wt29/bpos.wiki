@@ -1,1 +1,1 @@
-Sidebar
+[Building BPOS](https://github.com/wt29/bpos/wiki/Building)
